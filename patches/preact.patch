@@ -1,0 +1,21 @@
+diff --git a/package.json b/package.json
+index 97f56b27b4cc172b1fac0e43b2a0ee956942e7a9..5be67f64b30161b6efe66950aa2d59c752249f47 100644
+--- a/package.json
++++ b/package.json
+@@ -91,6 +91,16 @@
+       "import": "./compat/server.mjs",
+       "require": "./compat/server.js"
+     },
++    "./compat/server.edge": {
++      "browser": "./compat/server.browser.js",
++      "import": "./compat/server.mjs",
++      "require": "./compat/server.js"
++    },
++    "./compat/static.edge": {
++      "browser": "./compat/server.browser.js",
++      "import": "./compat/server.mjs",
++      "require": "./compat/server.js"
++    },
+     "./compat/server.browser": {
+       "types": "./compat/server.d.ts",
+       "default": "./compat/server.browser.js"
