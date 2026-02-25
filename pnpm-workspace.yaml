@@ -1,0 +1,2 @@
+patchedDependencies:
+  '@preact/compat': patches/@preact__compat.patch

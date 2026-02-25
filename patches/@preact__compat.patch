@@ -1,0 +1,16 @@
+diff --git a/package.json b/package.json
+index aaf9a3004533f0104aa9819dcf4c7626e7781508..86faf9d75e54709ee054e0249ecb026e15db1217 100644
+--- a/package.json
++++ b/package.json
+@@ -21,6 +21,11 @@
+       "import": "./server.mjs",
+       "require": "./server.js"
+     },
++    "./server.edge": {
++      "module": "./server.mjs",
++      "import": "./server.mjs",
++      "require": "./server.js"
++    },
+     "./client": {
+       "import": "./client.mjs",
+       "require": "./client.js"
